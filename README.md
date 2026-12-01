@@ -1,4 +1,4 @@
-<!-- TODO: add the NeurIPS 2026 paper page link (Paper badge) once it is live; confirm the project-page URL once GitHub Pages is enabled. -->
+<!-- TODO: add the NeurIPS 2026 official proceedings link (Paper badge) once it is live; confirm the project-page URL once GitHub Pages is enabled. -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/static/images/shadowbench-banner-dark.png">
@@ -15,7 +15,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Paper-NeurIPS%202026%20(coming%20soon)-lightgrey?logo=adobeacrobatreader&logoColor=white" alt="Paper (coming soon)">
+  <!-- <img src="https://img.shields.io/badge/Paper-NeurIPS%202026%20(coming%20soon)-lightgrey?logo=adobeacrobatreader&logoColor=white" alt="Paper (coming soon)"> -->
+  <a href="https://openreview.net/forum?id=IO7C0IFyvW"><img src="https://img.shields.io/badge/Paper-OpenReview-8C1B13" alt="Paper (OpenReview)"></a>
+  <a href="https://arxiv.org/abs/2611.15925"><img src="https://img.shields.io/badge/arXiv-2611.15925-b31b1b?logo=arxiv&logoColor=white" alt="arXiv"></a>
   <a href="https://sujanw0w.github.io/ShadowBench/"><img src="https://img.shields.io/badge/Project%20Page-ShadowBench-2F5BEA?logo=githubpages&logoColor=white" alt="Project page"></a>
   <a href="https://huggingface.co/collections/sujan-maharjan/shadowbench-datasets"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Datasets%20Collection-FFD21E" alt="Hugging Face datasets collection"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue" alt="License: MIT"></a>
@@ -139,13 +141,16 @@ Located in `unlearn_evaluation/`, this suite probes unlearned models for residua
 
 ## 📜 Citation
 
+<!-- TODO: replace with the official NeurIPS 2026 proceedings entry once it is available. -->
+
 ```bibtex
-% PLACEHOLDER: replace with the official NeurIPS 2026 entry once it is available.
-@inproceedings{maharjan2026shadowbench,
-  title     = {ShadowBench: Exposing Lexical Anchoring and the Illusion of Forgetting in Large Language Models},
-  author    = {Maharjan, Sujan and Liu, Lu},
-  booktitle = {Advances in Neural Information Processing Systems (NeurIPS), Evaluations and Datasets Track},
-  year      = {2026}
+@inproceedings{
+maharjan2026shadowbench,
+title={ShadowBench: Exposing Lexical Anchoring and the Illusion of Forgetting in Large Language Models},
+author={Sujan Maharjan and Lu},
+booktitle={The Fortieth Annual Conference on Neural Information Processing Systems Evaluations and Datasets Track},
+year={2026},
+url={https://openreview.net/forum?id=IO7C0IFyvW}
 }
 ```
 
